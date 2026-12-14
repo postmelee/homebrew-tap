@@ -1,8 +1,8 @@
 class HyperWaterfall < Formula
   desc "CLI helpers for Hyper-Waterfall framework lifecycle checks"
   homepage "https://github.com/postmelee/hyper-waterfall"
-  url "https://registry.npmjs.org/hyper-waterfall/-/hyper-waterfall-0.2.0.tgz"
-  sha256 "34dc90ca4b9cefa3f13034711e6bffc3f3c184360c44ab4924e00e26163e0cc7"
+  url "https://registry.npmjs.org/hyper-waterfall/-/hyper-waterfall-0.4.0.tgz"
+  sha256 "0a0463e0b0cac28f97db025d707aaaa9530671c2837d58f64c328ca236562851"
   license "MIT"
 
   depends_on "node"
